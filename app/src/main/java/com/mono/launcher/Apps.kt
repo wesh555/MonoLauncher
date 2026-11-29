@@ -1,5 +1,6 @@
 package com.mono.launcher
 
+import android.app.ActivityOptions
 import android.app.Application
 import android.content.BroadcastReceiver
 import android.content.ComponentName
@@ -105,5 +106,7 @@ fun launchApp(ctx: Context, app: AppEntry) {
         .addCategory(Intent.CATEGORY_LAUNCHER)
         .setComponent(app.component)
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED)
-    runCatching { ctx.startActivity(intent) }
+    // Custom zoom animation for opening the app (see res/anim).
+    val options = ActivityOptions.makeCustomAnimation(ctx, R.anim.app_in, R.anim.launcher_out)
+    runCatching { ctx.startActivity(intent, options.toBundle()) }
 }

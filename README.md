@@ -1,4 +1,4 @@
-# Mono: a black & white Android launcher
+# wesh: a black & white Android launcher
 
 Kotlin + Jetpack Compose. Min Android 8.0 (API 26).
 
@@ -28,3 +28,35 @@ To get a shareable APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
 ## Adding your own font
 Put a `.ttf` in `app/src/main/assets/fonts/`, then in `Prefs.kt` add an entry to `FontChoice` using
 `Typeface.createFromAsset(...)` (you'll need an application context; pass it via a small holder object).
+
+## v2: glass edition
+- Frosted-glass panels over a slowly moving black & white backdrop (real blur on Android 12+).
+- Phone tilt shifts the backdrop for a parallax feel.
+- Home: greeting with your name, big clock (solid hours, outlined minutes), DAY / WEEK / BATTERY rings, glass dock, phone / camera shortcuts.
+- Swipe down on home: glass control panel (flashlight, theme, haptics, aurora, focus mode, tilt, Wi-Fi, Bluetooth, glass strength).
+- Drawer: glass search bar, A-Z fast scroller, focus mode (pinned apps only).
+- Long-press an app: glass menu (pin, info, uninstall).
+
+## v3 extras
+- Double-tap the home screen to lock (Settings > Enable double-tap to lock; needs the accessibility switch once).
+- Swipe right on home: notes. Swipe left: camera. Swipe up: apps. Swipe down: control panel.
+- Search bar is also a calculator (try 12*5+3) and falls back to a web search.
+- Hide apps (long-press > Hide). They only show up when you search for them.
+- Clock styles: Stacked, One line, Mini. Theme can switch black/white automatically by time of day (Day/Night).
+- Control panel adds Notes, Alarm, Timer and Lock tiles.
+
+## v4 extras
+- Glass volume bar replaces the system volume popup (needs the accessibility switch; Settings > Glass volume bar).
+- Weather on home (type a city in settings; data from open-meteo.com).
+- Next calendar event on home (asks for calendar permission when you turn it on).
+- Music card with prev / play / next, and a notification count (needs Notification access for Mono).
+- Zoom animations when opening apps and when returning to Mono; the drawer rises, notes slide in from the left.
+- Note: the phone's own Recents screen belongs to the system and can't be restyled by a launcher.
+
+## v5: liquid glass
+- Brighter backdrop (light blobs, glowing glass discs, sharp rings) so the glass is clearly visible.
+- Smoked glass panels with rim light, a light sweep, press squish and flash.
+- Home elements float in one after another; touch ripples spread from your finger anywhere.
+- Glowing clock (fading hours, outlined minutes).
+- New lock screen art: Glass, Liquid, Orbit, Horizon (plus the older designs), all with vignette and film grain.
+- App is now called wesh and has its own icon. Recent apps appear as chips at the top of the drawer.

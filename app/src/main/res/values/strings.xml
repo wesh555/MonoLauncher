@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">Mono</string>
+    <string name="app_name">wesh</string>
+    <string name="lock_service_desc">Lets wesh lock your screen when you double-tap the home screen, and show wesh\'s own volume bar when you press the volume buttons. It does not read or record anything on your screen.</string>
 </resources>

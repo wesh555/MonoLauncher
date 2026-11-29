@@ -32,6 +32,7 @@ fun MonoTheme(prefs: MonoPrefs, content: @Composable () -> Unit) {
         ThemeMode.BLACK -> true
         ThemeMode.WHITE -> false
         ThemeMode.SYSTEM -> isSystemInDarkTheme()
+        ThemeMode.TIMED -> java.time.LocalTime.now().hour.let { it < 6 || it >= 18 }
     }
     val mono = remember(dark) {
         if (dark) MonoColors(Color.Black, Color.White) else MonoColors(Color.White, Color.Black)
